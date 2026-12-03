@@ -1,8 +1,8 @@
 # Homebrew cask for code-speed. packaging/render.sh fills in the version
 # and checksum; the release workflow pushes it to daemonx666/homebrew-tap.
 cask "code-speed" do
-  version "0.1.4"
-  sha256 "a2b2301786727ad396eb849aef732ba23d4bcac93f4b538b72c18a7f8ccf3ca2"
+  version "0.1.5"
+  sha256 "21b147c9f1f82a4ffd22b6d5f4097ce3d89fb8e7f774add65e29a3617de816ad"
 
   url "https://github.com/daemonx666/code-speed/releases/download/v#{version}/code-speed-v#{version}-macos-universal.zip"
   name "Code Speed"
